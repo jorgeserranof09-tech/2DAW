@@ -37,11 +37,14 @@ let mostrarMensajeError = function (mensaje, elemento) {
 
 
 function validar_dni(dni) {
-    let numero = dni.slice(0, 8);
-    let letra = dni.slice(8, 9);
+    let regEx = /^[0-9]{8}[A-Za-z]$/;
+    if (regEx.test(dni)) {
+        let numero = dni.slice(0, 8);
+        let letra = dni.slice(8, 9);
 
-    if (letras_validas[(numero % 23)] == letra) {
-        return true;
+        if (letras_validas[numero % 23] == letra.toUpperCase()) {
+            return true;
+        }
     }
     return false;
 
