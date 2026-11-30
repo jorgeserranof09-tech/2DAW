@@ -1,0 +1,5 @@
+responsive 1.5
+pelicula 2.5
+calendario 3
+cabecera  hero 2
+tarjeta 0.5

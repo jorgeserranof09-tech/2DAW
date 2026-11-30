@@ -1,0 +1,441 @@
+* {
+    margin: 0 auto;
+    padding: 0 auto;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+body {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(240, 242, 245);
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    width: 100%;
+    height: 600px;
+}
+
+.cabecera {
+    width: 100%;
+    background-color: black;
+}
+
+.info {
+    max-width: 2296px;
+    min-width: 2296px;
+    align-items: center;
+    display: flex;
+    align-content: center;
+    justify-content: space-between;
+    width: 80%;
+    height: 40px;
+
+
+}
+
+.cabecera .info1 {
+    color: rgb(207, 207, 39);
+
+}
+
+.cabecera .info2 {
+    color: white;
+}
+
+.cabecera .info3 {
+    color: white;
+}
+
+.info1,
+.info2,
+.info3 {
+    display: flex;
+}
+
+.hero {
+
+    width: 100%;
+    background-color: white;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo .veintiseis {
+    border-radius: 20px;
+    padding: 30px;
+    background-color: yellow;
+    margin: 0 10px 0;
+}
+
+.veintiseis p {
+    font-size: 30px;
+}
+
+.texto-p {
+    display: flex;
+    color: rgb(168, 168, 168);
+}
+
+.info-hero {
+    background-color: white;
+    width: 100%;
+    align-items: center;
+    height: 130px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.datos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    text-align: center;
+}
+
+.boton {
+
+    color: white;
+    width: 210px;
+    height: 0px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 60px;
+    background-color: rgb(20, 143, 102);
+}
+
+.boton .entradas {
+    font-size: 30px;
+    padding: 10px;
+}
+
+
+
+
+
+/* PELICULAS */
+
+.peliculas {
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 30px;
+}
+
+
+.titulo {
+    font-size: 80px;
+    margin: 0;
+}
+
+.contenedor-peliculas {
+    display: grid;
+    place-items: center;
+    grid-template-columns: repeat(3, 688px 229px 700px);
+    grid-template-rows: repeat(1, 100%);
+    gap: 20px;
+    width: 80%;
+    max-width: 2296px;
+    min-width: 2296px;
+    height: auto;
+}
+
+.cuadro {
+    color: white;
+    border-radius: 20px;
+}
+
+.cuadro h1 {
+    text-align: left;
+    margin: 0;
+}
+
+.cuadro1 {
+    width: 100%;
+    height: 100%;
+    background-color: rgb(16, 83, 83);
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    justify-content: space-between;
+    text-align: end;
+}
+
+.cuadro1 .circulo {
+    margin: 0 0 0 300px;
+    align-items: flex-end;
+    background-color: yellow;
+    width: 300px;
+    height: 300px;
+    border-radius: 100%;
+}
+
+.cuadro2 {
+    width: 100%;
+    background-color: rgb(69, 31, 207);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    justify-content: space-between;
+    text-align: end;
+}
+
+.cuadro2 .circulo {
+    margin: 0 0 0 80px;
+    align-items: flex-end;
+    background-color: rgb(114, 49, 218);
+    width: 100px;
+    height: 100px;
+    border-radius: 100%;
+}
+
+.cuadro3 {
+    width: 100%;
+    height: 100%;
+    display: grid;
+    grid-template-rows: 250px 250px;
+    gap: 20px;
+
+}
+
+.cuadro3_1 {
+    width: 100%;
+    height: 100%;
+    background-color: rgb(77, 24, 24);
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    justify-content: space-between;
+    text-align: end;
+}
+
+.cuadro3_1 .circulo {
+    margin: 0 0 0 380px;
+    align-items: flex-end;
+    background-color: rgb(224, 172, 170);
+    width: 130px;
+    height: 130px;
+    border-radius: 100%;
+}
+
+
+.contenedor_cuadros_1_2 {
+    display: grid;
+    grid-template-columns: 550px 330px;
+    gap: 20px;
+
+    width: 100%;
+    height: 100%;
+}
+
+.contenedor_cuadros_3_4 {
+    display: grid;
+    grid-template-columns: 330px 550px;
+    gap: 20px;
+    width: 100%;
+    height: 100%;
+}
+
+
+
+.cuadro3_2 {
+    width: 100%;
+    height: 100%;
+    background-color: rgb(75, 75, 75);
+     display: flex;
+    flex-direction: column;
+    padding: 20px;
+    justify-content: space-between;
+    text-align: end;
+}
+
+.cuadro3_2 .circulo {
+    margin: 0 0 0 180px;
+    align-items: flex-end;
+    background-color: rgb(190, 190, 190);
+    width: 100px;
+    height: 100px;
+    border-radius: 100%;
+}
+
+.cuadro3_3 {
+    width: 100%;
+    height: 100%;
+    background-color: rgb(68, 122, 68);
+     display: flex;
+    flex-direction: column;
+    padding: 20px;
+    justify-content: space-between;
+    text-align: end;
+
+}
+
+.cuadro3_3 .circulo {
+    margin: 0 0 0 170px;
+    align-items: flex-end;
+    background-color: rgb(71, 105, 73);
+    width: 100px;
+    height: 100px;
+    border-radius: 100%;
+}
+
+.cuadro3_4 {
+    width: 100%;
+    height: 100%;
+    background-color: rgb(0, 0, 0);
+     display: flex;
+    flex-direction: column;
+    padding: 20px;
+    justify-content: space-between;
+    text-align: end;
+}
+
+.cuadro3_4 .circulo {
+    margin: 0 0 0 380px;
+    align-items: flex-end;
+    background-color: yellow;
+    width: 100px;
+    height: 100px;
+    border-radius: 100%;
+}
+
+.titulo p {
+    font-size: 20px;
+    color: aqua;
+}
+
+
+
+/* SECTION */
+
+main {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    justify-content: center;
+    align-items: center;
+    max-width: 2296px;
+    min-width: 2296px;
+}
+
+.sedes h1,p,h2 {
+    margin: 0;
+}
+
+.festival {
+    display: grid;
+    padding: 50px;
+    background-color: black;
+    margin: 30px;
+    width: 80%;
+    height: 800px;
+}
+
+.festival p {
+    color: yellow;
+}
+
+.p-dias p {
+    color: rgb(172, 172, 172);
+}
+
+.festival h1 {
+    margin: 0;
+    font-size: 140px;
+    color: white;
+}
+
+.festival button {
+    border: none;
+
+    border-radius: 20px;
+    width: 200px;
+    height: auto;
+    padding: 20px;
+    background-color: yellow;
+    color: black;
+}
+
+
+.sedes {
+    margin-top: 100px;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    align-content: center;
+}
+
+
+.cards {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.p-info {
+    color: rgb(180, 180, 180);
+}
+
+.card {
+    padding: 30px;
+    border-radius: 20px;
+    margin: 10px;
+    background-color: white;
+    display: flex;
+    width: 600px;
+    max-width: 600px;
+    min-width: 600px;
+    flex-direction: column;
+    gap: 40px;
+    height: 300px;
+    max-height: 300px;
+    min-height: 300px;
+}
+
+.card h2 {
+    font-size: 30px;
+}
+
+.sedes h1 {
+    font-size: 50px;
+}
+
+
+/* MEDIA */
+@media screen AND (max-width: 770px) {
+    
+
+    .contenedor-peliculas {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .cards {
+        display: flex;
+        flex-direction: column;
+    }
+
+
+
+    
+}
