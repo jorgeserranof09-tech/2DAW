@@ -1,207 +1,141 @@
+/* RESETEO GENERAL */
 * {
     margin: 0 auto;
     padding: 0 auto;
     box-sizing: border-box;
 }
 
+/* CUERPO */
 body {
     width: 100%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
+    min-height: 100vh;
 }
 
-
-/* ENCABEZADO */
+/* CABECERA */
 header {
+    position: relative;
     width: 80%;
     display: flex;
     flex-direction: column;
     align-items: center;
-    height: 800px;
-    background-image: url("images/1.png");
-    background-repeat: no-repeat;
-    background-size: 100% 100%;
-    max-width: 2116px;
-    min-width: 2116px;
+    max-width: 1217px;
+    max-width: 1217px;
+    min-height: 550px;
+    height: 550px;
 }
 
-.contenedor-header {
-    margin-top: 20px;
-     display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 40px;
+
+header video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
 }
 
+
+.logo,
 nav {
+    position: relative;
+    z-index: 1;
+}
+
+/* LOGO */
+.logo {
+    text-align: center;
+}
+
+.logo h1 {
+    color: white;
+}
+
+.logo p {
+    color: white;
+}
+
+/* NAVEGACIÓN */
+nav {
+    margin-top: 20px;
     display: flex;
     justify-content: center;
-    align-content: center;
     align-items: center;
-    width: 2116px;
-    height: 60px;
-    background-color: rgba(92, 51, 10, 0.8);
-    color: white;
-    display: flex;
+    width: 100%;
+    background-color: rgb(49, 30, 4);
+    padding: 20px;
 }
 
 nav ul {
     display: flex;
-    gap: 20px;
-}
-.logo h1{
-    color: rgb(241, 144, 33);
+    gap: 25px;
+    list-style: none;
 }
 
-.logo h2 {
+nav a {
     color: white;
+    text-decoration: none;
 }
 
-.hero {
-    color: white;
-    background-color: rgba(92, 51, 10, 0.8);
-    display: flex;
-    flex-direction: column;
-    align-content: center;
-    width: 500px;
-    height: 300px;
-    border-radius: 10px;  
-}
-
-.hero h3 {
-    color: rgb(241, 144, 33);
-    font-size: 20px;
-}
-
-.hero h1 {
-    font-size: 50px;
-}
-
-.contenedor-hero {
-    border-radius: 10px;
-    display: grid;
-    grid-template-columns: repeat(2,1fr);
-}
-
-.contenido {
-    margin-top: 20px;
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    align-items: center;
-    padding: 30px 40px;
-}
-
-.contenido p {
-    margin-top: 20px;
-}
-
-.contenido button {
-    top: 254px;
-    position: absolute;
-    border: none;
-    border-radius: 10px;
-    padding: 20px 30px;
-    width: auto;
-    height: auto;
-    background-color: rgb(241, 144, 33);;
-}
-/* CARDS */
 
 main {
-    background-image: url("images/bg-img1.jpg");
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    max-width: 2116px;
-    min-width: 2116px;
     width: 80%;
-}
-
-main h1{
-    margin-top: 70px;
-    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
-}
-
-
-.cards {
-    margin-top: 20px;
-    display: grid;
-    grid-template-columns: repeat(2,1fr);
-}
-
-
-.card {
-    border-radius: 10px;
-    gap: 20px;
-    padding: 25px 28px;
-    background-color: rgb(213, 191, 166);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    margin: 10px;
-    width: 500px;
     height: auto;
-    justify-content: space-around;
-}
-
-.card button {
-    border: none;
-    border-radius: 8px;
-    padding: 20px 30px;
-    width: auto;
-    height: auto;
-    background-color: rgb(241, 144, 33);
-}
-
-.card img {
-    border-radius: 10px;
-    width: 70%;
-    height: 80%;
-}
-
-.card h3 {
-    font-family: Luci;
-    font-size: 25px;
-}
-
-/* PROMO */
-
-.promo {
-    background-image: url("images/bg-img2.jpg");
-    width: 80%;
-    height: 600px;
-    min-width: 2116px;
-    max-width: 2116px;
+    max-width: 1217px;
     display: flex;
     justify-content: center;
     align-items: center;
 }
 
-.promo-img {
+.top-ventas {
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
     width: 100%;
-    height: 100%;
-}
-
-.promo img{
-    z-index: 1;
+    height: 600px;
     position: relative;
-    width: 40%;
 }
 
-.promo-info {
-    width: 140px;
-    height: auto;
+.top-ventas img {
+    right: 0;
+    width: 100%;
+    height: 100%;
     position: absolute;
-    z-index: 2;
+    z-index: 0;
+}
+
+.top-ventas div {
+    position: relative;
+    z-index: 1;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
+}
+
+.card {
+    background-color: antiquewhite;
+    padding: 30px 10px;
+    width: 100%;
+    min-height: 350px;
+
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    align-items: center;
+}
+
+.cards img {
+    width: 80%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card button {
+    background-color: red;
+    width: 120px;
+    min-height: 35px;
 }
