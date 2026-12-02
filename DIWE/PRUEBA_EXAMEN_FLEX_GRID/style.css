@@ -213,6 +213,10 @@ main {
 /* SECTION 2*/
 .section_2 {
     margin-top: 30px;
+     display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 18px;
 }
 
 .section_2 p {
@@ -220,25 +224,259 @@ main {
     font-size: 14px;
 }
 
-.section_2 h1 {
+.titulo_salas h1 {
     font-size: 30px;
 }
 
 .horario {
-
+    flex: 1;
 }
 
+
 table {
+    border-radius: 10px;
     border: 1;
     background-color: white;
     font-size: 8px;
+    text-align: center;
+}
+
+table td h1 {
+    font-size: 10px;
 }
 
 table tr {
-    width: 60px;
     height: 40px;
 }
 
+table td {
+    width: 140px;
+}
 .especial {
     background-color: rgb(148, 148, 148);
+}
+
+.taquilla {
+    border-radius: 10px;
+    background-color: white;
+    padding: 20px 20px 6px 20px;
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    height: 420px;
+    justify-content: space-around;
+}
+
+.abono {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 10px;
+    border-radius: 10px;
+    color: white;
+    background-color: black;
+    height: 100px;
+}
+
+.tipo_precio {
+    display: flex;
+    justify-content: space-between;
+}
+
+.linea {
+    background-color: #777;
+    height: 1px;
+}
+.abono p {
+    color: #777;
+    font-size: 10px;
+}
+.titulo_precio h1 {
+    font-size: 15px;
+}
+
+.titulo_precio p {
+    font-size: 40px;
+    color: #f5c52b;
+}
+.titulo_precio {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+
+
+/* SECTION 3*/
+.peliculas {
+    margin-top: 40px;
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.peliculas .titulo_peliculas h1 {
+    font-size: 50px;
+}
+
+
+.peliculas .titulo_peliculas {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.peliculas .titulo_peliculas p {
+    font-size: 8px;
+    color: #087c68;
+}
+
+.contenedor-peliculas {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 2fr 0.8fr 2fr;
+    gap: 10px;
+    height: 250px;
+}
+
+
+.cuadro {
+    color: white;
+    border-radius: 9px;
+}
+
+.cuadro h1 {
+    font-size: 13px;
+    text-align: left;
+    margin: 0;
+}
+
+.cuadro1 {
+    padding: 10px;
+    background-color: rgb(16, 105, 88);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+.cuadro2 {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(39, 43, 105);
+    padding: 10px;
+    justify-content: space-between;
+}
+
+
+.cuadro3 {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    gap: 10px;
+}
+
+.cuadro1 .circulo {
+    margin: 0;
+    background-color: #eab936;
+    width: 95px;
+    height: 95px;
+    align-self: flex-end;
+    border-radius: 50%;
+}
+
+
+.cuadro2 .circulo {
+    width: 45px;
+    height: 45px;
+    align-self: flex-end;
+    margin: 0;
+    background-color: rgb(114, 135, 255);
+    border-radius: 50%;
+}
+
+
+
+.contenedor_cuadros_1_2 {
+    grid-template-columns: 1fr 0.65fr;
+    display: grid;
+    gap: 10px;
+    width: 100%;
+    height: 100%;
+}
+
+.cuadro3_1 {
+    background-color: rgb(100, 39, 59);
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    justify-content: space-between;
+}
+
+.cuadro3_1 .circulo {
+    align-self: flex-end;
+    margin: 0;
+    background-color: #ef9879;
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+}
+
+.cuadro3_2 {
+    background-color: rgb(65, 63, 55);
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    justify-content: space-between;
+}
+
+.cuadro3_2 .circulo {
+    align-self: flex-end;
+    background-color: #c4c0aa;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+}
+
+.contenedor_cuadros_3_4 {
+    display: grid;
+    grid-template-columns: 0.65fr 1fr;
+    gap: 10px;
+    width: 100%;
+    height: 100%;
+}
+
+.cuadro3_3 {
+    background-color: rgb(68, 87, 34);
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    justify-content: space-between;
+}
+
+.cuadro3_3 .circulo {
+    margin: 0;
+    background-color: #d3d45c;
+    width: 45px;
+    align-self: flex-end;
+    height: 45px;
+    border-radius: 50%;
+}
+
+.cuadro3_4 {
+    padding: 10px;
+    display: flex;
+    background-color: rgb(30, 29, 26);
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.cuadro3_4 .circulo {
+    width: 55px;
+    height: 55px;
+    background-color: #eab936;
+    align-self: flex-end;
+    margin: 0;
+    border-radius: 50%;
 }
