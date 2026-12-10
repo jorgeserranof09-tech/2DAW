@@ -1,0 +1,244 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    background-color: rgb(203, 203, 204);
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+header {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.header_1 {
+    width: 100%;
+    height: 18px;
+    background-color: #111;
+    display: flex;
+    justify-content: center;
+}
+
+.cabecera {
+    width: 65%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    background-color: #111;
+    font-size: 7px;
+
+}
+
+.cabecera p {
+    background-color: transparent;
+}
+
+.cabecera .fecha {
+    color: #e6bd25;
+}
+
+
+.header_2 {
+    width: 100%;
+    height: 42px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero {
+    width: 65%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+}
+
+.titulo {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    background-color: white;
+    flex-shrink: 0;
+}
+
+.titulo h1 {
+    width: 25px;
+    height: 25px;
+    border-radius: 7px;
+    background-color: #f5c52b;
+    font-size: 17px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.festival {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: white;
+}
+
+.festival h2 {
+    font-size: 12px;
+    background-color: white;
+}
+
+.festival p {
+    font-size: 6px;
+    background-color: white;
+}
+
+
+.programacion {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background-color: white;
+}
+
+.programacion div {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    background-color: white;
+}
+
+.programacion h1 {
+    font-size: 10px;
+    background-color: white;
+}
+
+.programacion p {
+    font-size: 7px;
+    color: #777;
+    background-color: white;
+}
+
+
+.boton {
+    background-color: white;
+}
+
+.boton button {
+    background-color: #087c68;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 5px 12px;
+    font-size: 8px;
+
+}
+
+.boton button span {
+    display: block;
+    font-size: 6px;
+    background-color: transparent;
+    color: white;
+}
+
+
+/* MAIN */
+
+main {
+    margin-top: 30px;
+    width: 65%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+.section_1 {
+    border-radius: 18px;
+    position: relative;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: #111;
+    width: 100%;
+    height: 280px;
+}
+
+.section_1 h1 {
+    width: 600px;
+    font-size: 39px;
+    color: white;
+}
+
+.section_1 .fecha p{
+    color: #e6bd25;
+    font-size: 8px;
+}
+
+.section_1 p {
+    width: 200px;
+    font-size: 8px;
+    color: rgb(180, 179, 179);
+}
+
+.section_1 button {
+    border: none;
+    border-radius: 20px;
+    padding: 10px 10px;
+    height: auto;
+    width: auto;
+    background-color: #e6bd25;
+}
+
+.numero-fondo {
+    -webkit-text-stroke: 2px #e6bd25;
+    right: 10px;
+    font-size: 260px;
+    color: rgba(230, 189, 37, 0);
+    position: absolute;
+}
+
+/* SECTION 2*/
+.section_2 {
+    margin-top: 30px;
+}
+
+.section_2 p {
+    color: rgb(11, 58, 42);
+    font-size: 14px;
+}
+
+.section_2 h1 {
+    font-size: 30px;
+}
+
+.horario {
+
+}
+
+table {
+    border: 1;
+    background-color: white;
+    font-size: 8px;
+}
+
+table tr {
+    width: 60px;
+    height: 40px;
+}
+
+.especial {
+    background-color: rgb(148, 148, 148);
+}

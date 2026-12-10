@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+
+    <style>
+        .header {
+            background-color: blueviolet;
+            height: 200px;
+        }
+        .main {
+            height: 100px;
+            background-color: green;
+        }
+        .cards {
+            background-color: blue;
+            height: 60px;
+        }
+        .footer {
+            height: 40px;
+            background-color: red;
+        }
+        .aside {
+            color: black;
+            background-color: orangered;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- IMPORTANTE: A CADA ELEMENTO DEBO ESPECIFICAR LA CLASE "COL" YA QUE BOOTSTRAP NO LO RECONOCE COMO
+    UN ELMENTO SIN LA CLASE -->
+    <div class="container text-center">
+        <div class="row ">
+            <div class="col header">
+                HEADER
+            </div>
+        </div>
+        <div class="row ">
+            <div class="col-8 main">
+                MAIN
+            </div>
+            <div class="col-4 main aside">
+                ASIDE
+            </div>
+        </div>
+        <div class="row widgets">
+            <div class="col cards">FILA1</div>
+            <div class="col cards">FILA2</div>
+            <div class="col cards">FILA3</div>
+        </div>
+        <div class="row footer">
+            <div class="col">
+                FOOTER
+            </div>
+        </div>
+    </div>
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
