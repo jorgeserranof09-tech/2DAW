@@ -1,0 +1,65 @@
+
+.blanco {
+    color: black;
+    background-color: white;
+}
+
+
+
+.encabezado {
+    height: auto;
+    background-image: url("images/header-background.jpg");
+}
+
+.encabezado h1 {
+    font-size: 120px;
+}
+
+.encabezado img {
+    border-radius: 30px;
+}
+
+
+.section1 {
+    background-color: #FFA500;
+}
+
+.unlock {
+    font-size: 12px;
+    color: black;
+}
+
+.unlock h1 {
+    font-size: 27px;
+}
+
+.unlock h2 {
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.formulario input {
+    padding: 8px;
+    margin: 8px;
+    border: none;
+    background-color: white;
+}
+
+.formulario input[type='submit'] {
+    background-color: transparent;
+    border-radius: 100px;
+    border: 1px solid black;
+}
+
+.instructor {
+    margin: 80px 0 80px 0;
+}
+
+.instructor img {
+    border-radius: 20px;
+}
+
+.numeros h1 {
+    font-size: 24px;
+}
+
