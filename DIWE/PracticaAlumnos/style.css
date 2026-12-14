@@ -1,7 +1,6 @@
-
 .blanco {
     color: black;
-    background-color: white;
+    background-color: rgb(235, 235, 235);
 }
 
 
@@ -9,6 +8,10 @@
 .encabezado {
     height: auto;
     background-image: url("images/header-background.jpg");
+}
+
+.logo img {
+    width: 200px;
 }
 
 .encabezado h1 {
@@ -63,3 +66,102 @@
     font-size: 24px;
 }
 
+
+.courses {
+    background-color: white;
+    border-radius: 20px;
+    padding: 50px;
+}
+
+.courses h1 {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.course {
+    height: 130px;
+}
+
+
+.elevate {
+    margin-top: 130px;
+}
+
+
+.elevate-learning img {
+    border-radius: 20px;
+}
+
+
+.join-us {
+    margin-top: 130px;
+}
+
+.card {
+    gap: 20px;
+    height: auto;
+    border: none;
+    border-radius: 20px;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.78), rgba(0, 0, 0, 0.78)),
+        url("images/invitation-background.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 110px;
+}
+
+.card button {
+    border: none;
+    color: black;
+    background-color: #FFA500;
+    border-radius: 100px;
+    height: 50px;
+    width: 180px;
+}
+
+.takeaway {
+    background-color: white;
+    flex-direction: column;
+    align-content: center;
+    width: auto;
+    height: auto;
+    margin: 20px 20px 20px 20px;
+    padding: 30px;
+}
+
+.takeaway h1{
+    margin-top: 15px;
+    font-size: 20px;
+}
+
+
+.bi {
+    color: #FFA500;
+    width: 100px;
+    height: 100px;
+    background-color: aliceblue;
+    padding: 15px;
+    border-radius: 50%;
+    font-size: 50px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.takeaway img {
+    color: #FFA500;
+    width: 100px;
+    height: 100px;
+    background-color: aliceblue;
+    padding: 15px;
+    border-radius: 50%;
+    font-size: 50px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.suscribe input[type="submit"]{
+    background-color: #FFA500;
+    
+}
