@@ -1,0 +1,101 @@
+/* COLORES DE FONDO DE LA PAGINA ENTERA */
+
+.blanco {
+    background-color: white;
+    color: black;
+}
+
+.azul-claro {
+    background-color: #F8F9FA;
+    color: black;
+}
+
+/* ENCABEZADO */
+.encabezado {
+    padding: 15px;
+
+}
+
+.encabezado a {
+    text-decoration: none;
+}
+
+.btn-contact {
+    color: rgb(121, 32, 116);
+    border: 1px solid rgb(121, 32, 116);
+    padding: 10px 15px;
+    border-radius: 50px;
+    font-weight: bold;
+    background-color: white;
+}
+
+
+
+
+/* HERO */
+.hero {
+    padding: 30px;
+    margin-top: 120px;
+}
+
+.hero .perfect {
+    color: blueviolet;
+}
+
+.more-details {
+    background-color: blueviolet;
+    border: 1px solid rgb(121, 32, 116);
+    padding: 10px 15px;
+    border-radius: 50px;
+}
+
+.contador h1{
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: #171C3A;
+    font-size: 50px;
+}
+
+/* SECTION CREATING INSPIRING OFFICE SPACES */
+.creating-inspiriging {
+    margin-top: 40px;
+}
+
+.creating-inspiriging h1 {
+    font-weight: bold;
+    font-size: 24px;
+    color: #171C3A;
+}
+
+.creating-inspiriging p {
+    text-align: justify;
+    align-content: center;
+}
+
+
+/* SECTION CREATE UNIQUE OFFICE SPACES */
+
+.create-unique-office ul{
+    list-style: none;
+    padding-left: 0;
+}
+
+.create-unique-office .bi {
+    font-size: 40px;
+    color: #4A53C7;
+    padding-right: 10px;
+}
+
+
+
+.get-started {
+    background-color: #4A53C7;
+    padding: 13px 25px;
+    border-radius: 50px;
+}
+
+
+/* SECTION SERVICES THAT WE OFFER */
+.cards h2 {
+    font-size: 20px;
+}
