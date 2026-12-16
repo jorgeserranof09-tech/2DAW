@@ -16,13 +16,18 @@
 
 }
 
+.encabezado img {
+    width: 100px;
+    height: 100px;
+}
+
 .encabezado a {
     text-decoration: none;
 }
 
 .btn-contact {
-    color: rgb(121, 32, 116);
-    border: 1px solid rgb(121, 32, 116);
+    color:#C8286B;
+    border: 1px solid #C8286B;
     padding: 10px 15px;
     border-radius: 50px;
     font-weight: bold;
@@ -35,7 +40,7 @@
 /* HERO */
 .hero {
     padding: 30px;
-    margin-top: 120px;
+    margin-top: 20px;
 }
 
 .hero .perfect {
@@ -43,13 +48,14 @@
 }
 
 .more-details {
-    background-color: blueviolet;
-    border: 1px solid rgb(121, 32, 116);
+    border: none;
+    color: white;
+    background-color: #3B49DF;
     padding: 10px 15px;
     border-radius: 50px;
 }
 
-.contador h1{
+.contador h1 {
     margin-bottom: 10px;
     font-weight: bold;
     color: #171C3A;
@@ -57,40 +63,65 @@
 }
 
 /* SECTION CREATING INSPIRING OFFICE SPACES */
-.creating-inspiriging {
+.creating-inspiring {
     margin-top: 40px;
+    margin-bottom: 40px;
 }
 
-.creating-inspiriging h1 {
+.creating-inspiring h1 {
     font-weight: bold;
     font-size: 24px;
     color: #171C3A;
 }
 
-.creating-inspiriging p {
-    text-align: justify;
-    align-content: center;
+.creating-inspiring p {
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto;
+    line-height: 1.6;
 }
 
 
 /* SECTION CREATE UNIQUE OFFICE SPACES */
 
-.create-unique-office ul{
+.imagenes {
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.imagen-fondo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 80%;
+    z-index: 1;
+}
+
+.imagen-delante {
+
+    width: 70%;
+    z-index: 2;
+    margin-right: 60px;
+}
+
+.create-unique-office ul {
     list-style: none;
     padding-left: 0;
 }
 
 .create-unique-office .bi {
-    font-size: 40px;
+    font-size: 30px;
     color: #4A53C7;
     padding-right: 10px;
 }
 
 
-
 .get-started {
+    color: white;
+    border: none;
     background-color: #4A53C7;
-    padding: 13px 25px;
+    padding: 10px 30px;
     border-radius: 50px;
 }
 
@@ -98,4 +129,38 @@
 /* SECTION SERVICES THAT WE OFFER */
 .cards h2 {
     font-size: 20px;
+}
+
+.cards .bi {
+    font-size: 50px;
+    color: #C8286B;
+}
+
+.cards .line {
+    height: 2px;
+    width: 80px;
+    color: black;
+}
+
+
+
+/* SECTION TRANSFORM YOUR WORKSPACE */
+.transform-your {
+    margin-top: 100px;
+}
+
+
+
+
+/* SECTION OUR TEAM */
+.our-team h1 {
+    font-size: 20px;
+}
+
+.our-team button {
+    background-color: #C8286B;
+    color: white;
+    padding: 10px 24px;
+    border: none;
+    border-radius: 50px;
 }
