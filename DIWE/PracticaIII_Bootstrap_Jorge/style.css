@@ -1,0 +1,88 @@
+.azul {
+    color: white;
+    background-color: #26282E;
+}
+
+.dashboard {
+    font-size: 30px;
+    background-color: #0A74DA;
+    color: white;
+}
+
+.blanco {
+    background-color: #F2F2F2;
+}
+
+.encabezado {
+    font-size: 18px;
+}
+
+.encabezado .bi {
+    color: white;
+}
+
+/* SECTION FORMULARIO */
+
+
+
+.cuerpo {
+    height: 200px;
+}
+
+
+.formulario form input {
+    border: none;
+    box-shadow: #26282E;
+}
+
+.formulario .enviar{
+    border-radius: 5px;
+    border: none;
+    color: white;
+    background-color: #0A74DA;
+}
+
+
+.estadisticas h2 {
+    color: green;
+}
+
+.estadisticas p {
+    color: rgb(161, 161, 161);
+}
+
+
+.estadisticas .fila {
+    background-color: white;
+    border: 1px solid rgb(219, 217, 217);
+}
+
+.tarjeta {
+    border: 1px solid rgb(219, 217, 217);
+    background-color: white;
+    padding-bottom: 20px;
+}
+
+.tarjeta img {
+    width: 30px;
+    height: 30px;
+    border-radius: 50px;
+}
+
+.comentarios button {
+    border: none;
+    border-radius: 5px;
+}
+
+.comentarios .check {
+    background-color: #31A864;
+}
+
+.comentarios .delete {
+    background-color: #B64847;
+}
+
+.comentarios .block {
+    background-color: transparent;
+    color: rgb(165, 165, 165);
+}
